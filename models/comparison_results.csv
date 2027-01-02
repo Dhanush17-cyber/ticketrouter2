@@ -1,0 +1,3 @@
+model,algorithm,split_strategy,accuracy,precision_weighted,recall_weighted,f1_weighted,f1_macro
+random-forest,RandomForestClassifier,stratified_group_kfold,0.84375,0.8845981527433139,0.84375,0.8487918876718232,0.8271914315427612
+logistic-regression-baseline,LogisticRegression,stratified_group_kfold,0.8375,0.8942374051069703,0.8375,0.8481258938913407,0.8199069994762856
